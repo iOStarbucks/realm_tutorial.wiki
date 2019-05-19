@@ -1,1 +1,1 @@
-.
+https://realm.io/kr/docs/data-model/
